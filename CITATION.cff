@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Automatic Differentiation Benchmarks"
+authors:
+  - family-names: Karyos
+    given-names: Kyriakos
+abstract: >-
+  Scientific C++ and Python benchmarks for automatic differentiation and
+  numerical differentiation, including independent demonstrations of
+  temperature derivatives through the published SIGMA1 Doppler-broadening
+  integral using a synthetic cross-section table.
+version: "0.1.0"
+repository-code: "https://github.com/kkaryos/automatic-differentiation-benchmarks"
+url: "https://github.com/kkaryos/automatic-differentiation-benchmarks"
+keywords:
+  - "automatic differentiation"
+  - "numerical differentiation"
+  - "SIGMA1"
+  - "neutron cross-sections"

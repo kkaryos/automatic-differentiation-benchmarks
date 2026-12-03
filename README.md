@@ -190,12 +190,6 @@ Open [Width sensitivity and finite-difference accuracy](notebooks/differentiatio
 | `tests/` | C++ analytical checks and Python numerical and CSV tests |
 | `data/`, `docs/`, `logical/` | Synthetic-input guidance, benchmark methodology, generated graphs, scientific background and diagrams |
 
-## Sigma1, cross-sections and libraries
-
-The default benchmark uses a dimensionless synthetic peak; the independent SIGMA1 examples use a generated resonance table and differentiate the published broadening integral. They are illustrative numerical examples, not production nuclear-data processing. The supplied Sigma1 source programs form a separate track and have not been independently validated against reference nuclear-data results.
-
-The autodiff C++, XAD, PyTorch C++ Autograd and Clad adapters are demonstrated on both the synthetic benchmark and, in the independent examples, the SIGMA1 integral. A separate [Sigma1 implementation track](src/sigma1/README.md) contains the provided tabulated-cross-section C++ programs, including a PyTorch Autograd example. See the [scientific background, library logos, diagrams and references](logical/README.md).
-
 ## Internship document excerpts
 
 Selected background pages from the internship report and presentation are included in [docs/internship-excerpts/](docs/internship-excerpts/README.md). These are not complete copies of the source documents. Library-specific integration details and original comparison, runtime and memory results are omitted from the excerpts.
@@ -204,7 +198,7 @@ Selected background pages from the internship report and presentation are includ
 
 The deterministic grid is generated at run time, so no download or random seed is needed. The C++ benchmark uses double precision and scalar evaluations. The timing includes derivative setup for each call. The memory measurement includes the process and its libraries. Compare results collected under the same compiler, build flags, dependency versions and hardware. The synthetic workload does not establish performance or numerical accuracy for neutron transport. Sigma1 source programs accept user-provided tables, which are excluded from this repository. Their numerical results have not been independently validated here. All benchmark results produced here are new measurements.
 
-Publication and any project licence require explicit intellectual-property and redistribution clearance. Third-party dependencies retain their respective licences.
+The recommended software citation is in [CITATION.cff](CITATION.cff). No project licence is assigned; publication and any licence require explicit intellectual-property and redistribution clearance. Third-party dependencies retain their respective licences.
 
 ## Author and acknowledgements
 

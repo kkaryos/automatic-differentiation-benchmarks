@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "automatic-differentiation-benchmarks"
+version = "0.1.0"
+description = "Synthetic benchmarks for automatic differentiation and finite differences"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["matplotlib>=3.8"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "jupyterlab>=4.0", "nbconvert>=7.0", "ipykernel>=6.0"]
+
+[project.scripts]
+adbench-plot = "ad_benchmarks.plotting:main"
+
+[tool.setuptools.packages.find]
+where = ["python"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests/python"]
+pythonpath = ["python"]

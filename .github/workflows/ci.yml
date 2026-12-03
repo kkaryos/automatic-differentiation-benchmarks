@@ -1,0 +1,33 @@
+name: Build and test
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  baseline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build C++ baseline
+        run: |
+          cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
+          cmake --build build --parallel
+          ctest --test-dir build --output-on-failure
+      - name: Test Python and execute notebook
+        env:
+          MPLBACKEND: Agg
+        run: |
+          python -m pip install -r requirements.txt
+          python -m pytest
+          mkdir -p results
+          build/bench_fd accuracy > results/fd-accuracy.csv
+          build/bench_fd runtime 2 2 > results/fd-runtime.csv
+          adbench-plot accuracy results/fd-accuracy.csv --output results/accuracy
+          adbench-plot runtime results/fd-runtime.csv --output results/runtime
+          jupyter nbconvert --to notebook --execute \
+            --output-dir "${RUNNER_TEMP}" notebooks/differentiation_accuracy.ipynb

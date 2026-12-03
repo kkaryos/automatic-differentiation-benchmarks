@@ -1,0 +1,36 @@
+{
+  "input": "deterministic synthetic resonance table",
+  "temperature_K": 600.0,
+  "finite_difference_step_K": 0.1,
+  "results": {
+    "autodiff C++ forward": {
+      "max_absolute_difference_from_finite_difference": 4.2925374084228085e-12,
+      "rms_difference_from_finite_difference": 6.531507244463007e-13
+    },
+    "autodiff C++ reverse": {
+      "max_absolute_difference_from_finite_difference": 4.292516591741097e-12,
+      "rms_difference_from_finite_difference": 6.531504378197486e-13
+    },
+    "XAD forward": {
+      "max_absolute_difference_from_finite_difference": 4.292536703691396e-12,
+      "rms_difference_from_finite_difference": 6.531505973526273e-13
+    },
+    "XAD reverse": {
+      "max_absolute_difference_from_finite_difference": 4.292566627671357e-12,
+      "rms_difference_from_finite_difference": 6.534748931723462e-13
+    },
+    "PyTorch C++ Autograd reverse": {
+      "max_absolute_difference_from_finite_difference": 4.29247864466506e-12,
+      "rms_difference_from_finite_difference": 6.531524269861202e-13
+    },
+    "Clad forward": {
+      "max_absolute_difference_from_finite_difference": 4.292523042744023e-12,
+      "rms_difference_from_finite_difference": 6.531396523370024e-13
+    },
+    "Clad reverse": {
+      "max_absolute_difference_from_finite_difference": 4.292513339134579e-12,
+      "rms_difference_from_finite_difference": 6.531454499844558e-13
+    }
+  },
+  "interpretation": "Differences from finite differences are comparisons, not independent accuracy certification."
+}

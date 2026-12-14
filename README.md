@@ -204,4 +204,4 @@ The recommended software citation is in [CITATION.cff](CITATION.cff). No project
 
 **Kyriakos Karyos** · CEA Saclay, DES/DM2S/SERMA/LTSD · Academic year 2023–2024
 
-Master's internship, *Testing the Computation of the Doppler Effect on Cross Sections Using an Automatic Differentiation Method*. Thanks to supervisors Alexis Jinaphanh and Davide Mancusi for their guidance.
+Master's internship, *Testing the Computation of the Doppler Effect on Cross Sections Using an Automatic Differentiation Method*. Thanks to supervisors Alexis Jinaphanh, Davide Mancusi and Andrea Zoia for their guidance.
